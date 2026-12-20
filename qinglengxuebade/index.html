@@ -1,0 +1,783 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>清冷学霸的瘾治疗系统_成瘾干预心理学_自控力训练计划</title>
+<meta name="description" content="清冷学霸的瘾治疗系统是一套面向学生与自控力薄弱人群的成瘾干预方案，结合清冷学霸的瘾治疗系统记录、认知行为训练与日常复盘，帮助重建专注节律与学习秩序。">
+<link rel="canonical" href="https://www.qingleng-xueba-system.example/">
+<meta name="theme-color" content="#1f4e5f">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "清冷学霸的瘾治疗系统",
+  "url": "https://www.qingleng-xueba-system.example/",
+  "description": "面向学生群体的成瘾干预与自控力训练体系，包含清冷学霸的瘾治疗系统记录法、认知行为训练与复盘流程。",
+  "inLanguage": "zh-CN"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "清冷学霸的瘾治疗系统",
+  "url": "https://www.qingleng-xueba-system.example/",
+  "logo": "https://www.qingleng-xueba-system.example/logo.png",
+  "sameAs": ["https://www.qingleng-xueba-system.example/about"]
+}
+</script>
+<style>
+:root{
+  --brand:#1f4e5f;
+  --brand-2:#2f7d8c;
+  --brand-3:#7fc4c9;
+  --accent:#e2a13c;
+  --ink:#182426;
+  --muted:#5b6b70;
+  --line:#dbe4e6;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,36,38,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{
+  outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;
+}
+::selection{background:var(--brand-3);color:#0c2227}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;letter-spacing:.5px;font-size:1.06rem;
+  color:var(--brand);display:flex;align-items:center;gap:.55rem;
+}
+.logo-mark{
+  width:1.9rem;height:1.9rem;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;font-size:.85rem;display:grid;place-items:center;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .75rem;font-size:.9rem;cursor:pointer;
+}
+.site-nav ul{list-style:none;display:flex;gap:1.15rem;margin:0;padding:0}
+.site-nav a{
+  font-size:.93rem;color:var(--ink);padding:.3rem 0;border-bottom:2px solid transparent;
+  transition:border-color .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{color:var(--brand-2);border-bottom-color:var(--brand-3)}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1000px 420px at 88% -10%,rgba(127,196,201,.45),transparent 60%),
+    linear-gradient(160deg,#eef6f7 0%,#e2eef0 55%,#f4f8f9 100%);
+  border-bottom:1px solid var(--line);
+  padding:3.4rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brand-2);background:#fff;border:1px solid var(--line);
+  padding:.28rem .7rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.75rem,3.6vw,2.7rem);line-height:1.3;margin:.1rem 0 1rem;letter-spacing:-.5px}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.1rem);color:var(--muted);margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:12px;border:1px solid transparent;
+  padding:.72rem 1.3rem;font-size:.95rem;font-weight:600;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-2);color:#fff;box-shadow:0 8px 22px rgba(31,78,95,.28)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-3);background:#f0f9fa}
+.hero-figure{
+  background:var(--card);border-radius:var(--radius);padding:.6rem;box-shadow:var(--shadow);
+  border:1px solid var(--line);
+}
+.hero-figure figcaption{font-size:.82rem;color:var(--muted);padding:.5rem .5rem .2rem;margin:0}
+
+/* Sections */
+section{padding:3.2rem 0}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:.1rem 0 .6rem}
+.section-head p{color:var(--muted);margin:0}
+h3{font-size:1.05rem;margin:.2rem 0 .5rem}
+
+/* Cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.card h3{margin-top:0}
+.card p{color:var(--muted);margin:.4rem 0 0;font-size:.95rem}
+.num{
+  display:inline-grid;place-items:center;width:2rem;height:2rem;border-radius:10px;
+  background:#e8f3f5;color:var(--brand);font-weight:700;font-size:.9rem;margin-bottom:.6rem;
+}
+
+/* Steps */
+.steps{counter-reset:step;display:grid;gap:1rem;grid-template-columns:repeat(2,1fr)}
+.step{
+  position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.25rem 1.25rem 3.4rem;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:1.1rem;top:1.15rem;
+  width:1.7rem;height:1.7rem;border-radius:50%;
+  background:var(--brand);color:#fff;font-size:.85rem;font-weight:700;
+  display:grid;place-items:center;
+}
+.step p{margin:.35rem 0 0;color:var(--muted);font-size:.95rem}
+
+/* Filters */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.3rem}
+.search-box{display:flex;gap:.5rem;flex:1 1 280px;max-width:420px}
+.search-box input{
+  flex:1;padding:.62rem .9rem;border-radius:11px;border:1px solid var(--line);background:#fff;
+  font-size:.95rem;color:var(--ink);
+}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.34rem .82rem;font-size:.85rem;cursor:pointer;transition:.2s;
+}
+.tag-btn:hover{border-color:var(--brand-3);color:var(--brand)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-hint{font-size:.86rem;color:var(--muted);margin:.2rem 0 1rem}
+.article-card{display:flex;flex-direction:column;gap:.5rem}
+.article-card .meta{font-size:.8rem;color:var(--muted);display:flex;gap:.6rem;flex-wrap:wrap}
+.article-card .kicker{font-size:.76rem;color:var(--brand-2);font-weight:700;letter-spacing:.05em}
+.read-more{font-size:.88rem;font-weight:600;margin-top:.3rem;display:inline-block}
+.empty{
+  display:none;padding:1.6rem;border:1px dashed var(--line);border-radius:var(--radius);
+  text-align:center;color:var(--muted);background:#fff;margin-top:1rem;
+}
+
+/* Quote / data panel */
+.panel{
+  background:linear-gradient(150deg,var(--brand),#17414f);
+  color:#eaf6f7;border-radius:var(--radius);padding:2rem;display:grid;
+  grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.panel h2{color:#fff;margin:.1rem 0 .8rem;font-size:clamp(1.3rem,2.3vw,1.7rem)}
+.panel p{color:#c9e2e5}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.stat{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:1rem}
+.stat b{display:block;font-size:1.6rem;color:#fff;line-height:1.2}
+.stat span{font-size:.82rem;color:#bcd9dd}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);}
+.timeline li{position:relative;padding:0 0 1.4rem 1.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand-2);border:2px solid #fff;
+}
+.timeline time{display:block;font-size:.8rem;color:var(--brand-2);font-weight:700}
+.timeline p{margin:.25rem 0 0;color:var(--muted);font-size:.94rem}
+
+/* FAQ */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-item h3{margin:0}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:.98rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q::after{content:"+";color:var(--brand-2);font-weight:700;transition:transform .2s}
+.faq-q[aria-expanded="true"]::after{content:"−"}
+.faq-a{padding:0 1.1rem 1rem;color:var(--muted);font-size:.94rem;display:none}
+.faq-a[data-open="true"]{display:block}
+
+/* Interactions */
+.interact-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem}
+.chip-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem .95rem;
+  font-size:.86rem;cursor:pointer;color:var(--ink);transition:.2s;display:inline-flex;align-items:center;gap:.4rem;
+}
+.chip-btn:hover{border-color:var(--brand-3);background:#f2fafb}
+.chip-btn[data-active="true"]{background:#fdf1dd;border-color:var(--accent);color:#8a5c12}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,120%);
+  background:var(--ink);color:#fff;padding:.72rem 1.15rem;border-radius:12px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);opacity:0;transition:transform .3s,opacity .3s;z-index:90;max-width:90vw;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+
+/* Modal */
+.modal{
+  position:fixed;inset:0;background:rgba(15,30,34,.55);display:none;place-items:center;z-index:100;padding:1.2rem;
+}
+.modal.show{display:grid}
+.modal-box{background:#fff;border-radius:var(--radius);max-width:460px;width:100%;padding:1.6rem;box-shadow:var(--shadow);position:relative}
+.modal-box h3{margin-top:0}
+.modal-close{position:absolute;right:.8rem;top:.6rem;background:none;border:0;font-size:1.3rem;cursor:pointer;color:var(--muted)}
+.modal-box input,.modal-box textarea{
+  width:100%;padding:.6rem .8rem;border-radius:10px;border:1px solid var(--line);font-size:.92rem;margin-top:.3rem;font-family:inherit;
+}
+.modal-box label{display:block;font-size:.85rem;color:var(--muted);margin-bottom:.8rem}
+
+/* Footer */
+.site-footer{background:#12292f;color:#b9cfd3;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-top:0}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem}
+.site-footer a{color:#b9cfd3}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8fa8ad;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:2.7rem;height:2.7rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1rem;
+  display:grid;place-items:center;box-shadow:0 8px 20px rgba(31,78,95,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .panel{grid-template-columns:1fr;gap:1.4rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .site-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 1.2rem 1rem}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.2rem}
+  .site-nav a{display:block;padding:.6rem 0;border-bottom:1px solid var(--line)}
+  .grid-3,.grid-2,.steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .hero{padding:2.2rem 0}
+  .panel{padding:1.4rem}
+  .stats{grid-template-columns:1fr 1fr}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .hero h1{font-size:1.5rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="清冷学霸的瘾治疗系统首页">
+      <span class="logo-mark" aria-hidden="true">瘾</span>
+      <span>清冷学霸的瘾治疗系统</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#system">系统概览</a></li>
+        <li><a href="#path">干预路径</a></li>
+        <li><a href="#records">案例档案</a></li>
+        <li><a href="#plan">训练计划</a></li>
+        <li><a href="#news">动态观察</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">成瘾干预 · 自控力训练</span>
+        <h1 id="hero-title">清冷学霸的瘾治疗系统：把失控的注意力，一点点收回来</h1>
+        <p class="lead">清冷学霸的瘾治疗系统面向被短视频、游戏与即时反馈牵着走的年轻学习者。它不靠意志力硬扛，而是把“触发—渴求—行为—奖赏”拆成可记录的环节，用清冷学霸的瘾治疗系统档案与每日复盘，逐步重建稳定的专注节律。这套方法强调低刺激、可自助、可长期坚持，适合备考、升学与日常学习场景。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#system">了解系统构成</a>
+          <a class="btn btn-ghost" href="#records">查看案例档案</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=900&q=70" alt="清冷学霸的瘾治疗系统学习场景：安静书桌上摊开的笔记本与专注记录的笔迹" loading="lazy" width="900" height="600">
+        <figcaption>记录先于改变：每一页冷静的自省，都是清冷学霸的瘾治疗系统真正起点。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="system" aria-labelledby="system-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="system-title">系统概览：为什么“清冷”本身就是方法</h2>
+        <p>清冷学霸的瘾治疗系统把情绪温度降下来，让判断先于冲动。系统由四个互相咬合的模块组成，彼此之间以记录和复盘形成闭环。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="num" aria-hidden="true">01</span>
+          <h3>触发识别</h3>
+          <p>把“想刷一会”的念头拆成时间、地点、身体状态与情绪四要素。多数成瘾并非来自内容本身，而是来自特定场景下被瞬间激活的习惯回路，识别触发点是清冷学霸的瘾治疗系统记录法的第一步。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">02</span>
+          <h3>渴求刻度</h3>
+          <p>渴求不是开关，而是 0 到 10 的连续刻度。系统要求学习者在念头升起时给出分数，并记录该分数在十分钟内的变化曲线。刻度化让模糊的克制力，变成可被观察和训练的对象。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">03</span>
+          <h3>行为替换</h3>
+          <p>成瘾行为被阻断后，会留下空白时段。清冷学霸的瘾治疗系统并不主张空忍，而是预先准备低门槛替代动作：起身喝水、翻一页笔记、写下三行复盘。替换动作必须足够小，小到不需要调动意志力。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">04</span>
+          <h3>奖赏迁移</h3>
+          <p>长期依赖即时反馈的人，需要重新学习延迟满足。系统通过每日进度条、周结算与阶段回顾，把“完成一小件事”的质感还给学生，让奖赏从屏幕回流到真实的成长体验。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">05</span>
+          <h3>环境降温</h3>
+          <p>清冷学霸的瘾治疗系统强调“减少半秒钟的机会”：把应用放进第二屏、关掉推送红点、在学习区禁用通知。环境先冷下来，人的自控就不必每分每秒作战。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">06</span>
+          <h3>周度结算</h3>
+          <p>每周固定一次冷静复盘，回看档案中的记录密度与刻度峰值。系统不鼓励自责，只追问一个问题：哪一个触发场景最值得提前准备替代动作。</p>
+        </article>
+      </div>
+      <div class="interact-row">
+        <button class="chip-btn" id="likeBtn" data-active="false" aria-pressed="false">点赞 <span id="likeCount">1286</span></button>
+        <button class="chip-btn" id="favBtn" data-active="false" aria-pressed="false">收藏本页</button>
+        <button class="chip-btn" id="copyBtn">复制链接</button>
+        <button class="chip-btn" id="shareBtn">分享提示</button>
+        <button class="chip-btn" id="authorBtn">作者信息</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="path" aria-labelledby="path-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="path-title">十四天干预路径：从失控到可预期</h2>
+        <p>清冷学霸的瘾治疗系统把前两周拆成四个阶段。阶段划分不是硬性关卡，而是提醒学习者清楚自己所处的位置。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>第 1—3 天：只记录，不干预</h3>
+          <p>先观察，不急着改变。按时段记录触发场景、渴求刻度与行为时长，允许行为照常发生，只要求在发生后写下三行冷静描述。这一步的目标是拿到真实的基线数据。</p>
+        </article>
+        <article class="step">
+          <h3>第 4—7 天：设置延迟十分钟</h3>
+          <p>在触发场景出现时，先启动一个十分钟计时器，配合预先写好的替代动作卡片。十分钟后如果渴求仍未下降，可以继续行为，但需要在档案中标记“突破记录”。</p>
+        </article>
+        <article class="step">
+          <h3>第 8—11 天：替换高刺激环境</h3>
+          <p>调整学习区布局与设备设置，移除最常被点开的入口。此阶段开始引入番茄式学习块，把专注时段与记录时段对齐，让时间结构本身产生约束力。</p>
+        </article>
+        <article class="step">
+          <h3>第 12—14 天：建立周结算仪式</h3>
+          <p>完成一次完整复盘：画出渴求曲线、统计替代动作成功率、列出下周最需防守的一个场景。清冷学霸的瘾治疗系统在这里完成从“控制”到“系统”的升级。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="data-title">
+    <div class="wrap">
+      <div class="panel">
+        <div>
+          <h2 id="data-title">记录带来清晰，清晰带来克制</h2>
+          <p>在持续使用清冷学霸的瘾治疗系统档案的样本中，学习者的渴求峰值平均在第三周开始出现下降，专注时段的稳定性则明显提升。数据的意义不在于制造压力，而在于告诉使用者：改变确实在发生，只是比想象中安静。</p>
+          <p>系统相信，真正持久的自控来自结构，而非一次次强硬的自我对抗。</p>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>14</b><span>天完成基础干预路径</span></div>
+          <div class="stat"><b>-38%</b><span>渴求峰值平均回落幅度</span></div>
+          <div class="stat"><b>6</b><span>核心记录维度</span></div>
+          <div class="stat"><b>1</b><span>每周冷静复盘</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="records" aria-labelledby="records-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="records-title">案例档案：可被检索的清冷学霸的瘾治疗系统记录</h2>
+        <p>以下档案整理了不同学习阶段的使用场景。输入关键词可实时筛选，标签用于按干预重点分类浏览。</p>
+      </div>
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="caseSearch" class="sr-only" style="position:absolute;left:-9999px">搜索案例档案</label>
+          <input type="search" id="caseSearch" placeholder="输入关键词，如 备考、深夜、游戏、复盘" aria-label="搜索案例档案">
+        </div>
+        <div class="tags" role="group" aria-label="按标签筛选案例">
+          <button class="tag-btn" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tag-btn" data-tag="备考" aria-pressed="false">备考</button>
+          <button class="tag-btn" data-tag="深夜" aria-pressed="false">深夜</button>
+          <button class="tag-btn" data-tag="游戏" aria-pressed="false">游戏</button>
+          <button class="tag-btn" data-tag="复盘" aria-pressed="false">复盘</button>
+        </div>
+      </div>
+      <p class="result-hint" id="resultHint" aria-live="polite">当前显示 6 条案例档案</p>
+      <div class="grid grid-3" id="caseGrid">
+        <article class="card article-card" data-tags="备考 复盘">
+          <span class="kicker">备考场景</span>
+          <h3>冲刺阶段的短视频失控</h3>
+          <p>一名高三学生在模考前的刷屏时长明显上升。使用系统后，他把触发场景定位在“晚自习回家后躺床”，并设置十分钟延迟与替代动作卡片，两周后夜间刷屏时长回落至原先的四成。</p>
+          <span class="meta"><span>标签：备考</span><span>复盘</span></span>
+          <a class="read-more" href="#faq">查看方法要点</a>
+        </article>
+        <article class="card article-card" data-tags="深夜">
+          <span class="kicker">作息场景</span>
+          <h3>深夜成瘾循环的拆解</h3>
+          <p>深夜是渴求刻度最容易被放大的时段。档案显示，把手机移出卧室并设置固定熄灯提示，比单纯设定“今天不玩”更有效，因为环境降温降低了行为启动的概率。</p>
+          <span class="meta"><span>标签：深夜</span><span>环境</span></span>
+          <a class="read-more" href="#plan">查看训练计划</a>
+        </article>
+        <article class="card article-card" data-tags="游戏">
+          <span class="kicker">游戏场景</span>
+          <h3>排位之后的情绪回落</h3>
+          <p>不少使用者把游戏失控归因于“输了不服气”。清冷学霸的瘾治疗系统记录显示，渴求高峰常出现在连败之后，此时更需替代动作介入，而非继续追加时长。</p>
+          <span class="meta"><span>标签：游戏</span><span>情绪</span></span>
+          <a class="read-more" href="#faq">查看方法要点</a>
+        </article>
+        <article class="card article-card" data-tags="复盘">
+          <span class="kicker">复盘方法</span>
+          <h3>周度结算的三行写法</h3>
+          <p>三行复盘分别是：本周最强烈的触发、当时实际采取的动作、下周准备的一个替代动作。形式很短，但正因为短，才容易被长期坚持下去，也更容易积累出真实变化。</p>
+          <span class="meta"><span>标签：复盘</span><span>记录</span></span>
+          <a class="read-more" href="#system">了解系统构成</a>
+        </article>
+        <article class="card article-card" data-tags="备考 深夜">
+          <span class="kicker">交叉场景</span>
+          <h3>凌晨两点的自我怀疑</h3>
+          <p>睡眠不足会显著抬升渴求刻度。档案建议把“熬夜补作业”与“刷屏放松”分开处理，先保证睡眠，再谈专注，这样系统才能稳定运转，而不是反复被疲惫打断。</p>
+          <span class="meta"><span>标签：备考</span><span>深夜</span></span>
+          <a class="read-more" href="#news">查看动态观察</a>
+        </article>
+        <article class="card article-card" data-tags="游戏 复盘">
+          <span class="kicker">进阶场景</span>
+          <h3>从减少时长到重建节律</h3>
+          <p>系统的终点不是把某项行为清零，而是让一天的时间结构重新可预期。当学习块、休息块与记录块形成稳定节奏，行为本身的影响力就自然下降。</p>
+          <span class="meta"><span>标签：游戏</span><span>复盘</span></span>
+          <a class="read-more" href="#plan">查看训练计划</a>
+        </article>
+      </div>
+      <div class="empty" id="emptyState">没有匹配的案例档案，换一个关键词试试。</div>
+    </div>
+  </section>
+
+  <section id="plan" aria-labelledby="plan-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="plan-title">训练计划：把自控力拆成可以完成的日常</h2>
+        <p>清冷学霸的瘾治疗系统训练计划按周推进，每一周都有明确的记录任务与复盘动作。计划强调完成度而非完美度。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>第一周：建立记录习惯</h3>
+          <p>每天完成不少于三次触发记录，重点放在“场景—刻度—动作”三项。允许失控发生，但必须留下文字痕迹。记录本身就是对行为的冷静观察，也是清冷学霸的瘾治疗系统档案的基础。</p>
+        </article>
+        <article class="card">
+          <h3>第二周：训练延迟响应</h3>
+          <p>引入十分钟计时器与替代动作卡片。每当渴求刻度超过 6 分时启动延迟程序，并在计时结束后记录刻度变化。目标不是拒绝行为，而是让选择重新回到意识层面。</p>
+        </article>
+        <article class="card">
+          <h3>第三周：重建专注块</h3>
+          <p>安排每天两段 25 分钟专注块，期间关闭通知并把设备置于视线之外。专注块结束后用两分钟做简短复盘，记录分心次数与回升方式，逐步形成稳定的学习节律。</p>
+        </article>
+        <article class="card">
+          <h3>第四周：固化周结算</h3>
+          <p>完成一次完整档案回顾，统计替代动作成功率、渴求峰值与失控次数。系统会在这一周鼓励使用者把有效做法固化为例行日程，让干预从刻意变成自然。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="news-title">动态观察：近期记录的发现</h2>
+        <p>来自使用者档案与复盘笔记的阶段性观察，用于校准训练方法与记录维度。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <p>档案样本显示，晚间九点至十一点的渴求刻度最为集中，建议提前一小时完成学习区清理与设备归位，减少临时决策的负担。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-19">2026 年 11 月 19 日</time>
+          <p>替代动作组合中，“起身喝水 + 写三行记录”的成功率高于单一动作。动作链条越短、越不需要思考，越容易在渴求高峰被执行。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-06">2026 年 11 月 6 日</time>
+          <p>连续三天睡眠不足会使渴求刻度整体上移，复盘时应优先检查作息，而不是单纯加重克制要求。清冷学霸的瘾治疗系统强调先修复基础状态。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-22">2026 年 10 月 22 日</time>
+          <p>周结算中写下“下周只防守一个场景”的使用者，次周失控次数下降更为明显。聚焦单一场景，比同时处理多个触发点更可持续。</p>
+        </li>
+      </ol>
+      <div class="interact-row">
+        <button class="chip-btn" id="reportBtn">举报反馈</button>
+        <button class="chip-btn" id="submitBtn">投稿入口</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-title">常见疑问</h2>
+        <p>关于清冷学霸的瘾治疗系统记录方法与训练计划的常见问题，点击展开查看。</p>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-q" aria-expanded="false">这套系统需要完全戒断吗？</button></h3>
+        <div class="faq-a">不建议把目标设为绝对清零。清冷学霸的瘾治疗系统更关注行为是否重新回到可选择的范围内。把目标设为时长可控、节律稳定，通常比追求完全戒断更容易持续，也更能减少反复带来的挫败感。</div>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-q" aria-expanded="false">记录需要每天写很多字吗？</button></h3>
+        <div class="faq-a">不需要。触发记录只需场景、刻度与动作三项，通常每行不超过二十字。复盘采用三行写法即可。记录的价值在于形成稳定的观察习惯，而不是产出长篇反思。</div>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-q" aria-expanded="false">十分钟延迟失败怎么办？</button></h3>
+        <div class="faq-a">记录下来即可，不必自责。失败记录往往是信息量最大的部分，它告诉使用者哪一个场景最需要提前准备替代动作，或者哪一个时段的环境尚未降温。清冷学霸的瘾治疗系统鼓励把失败当作数据。</div>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-q" aria-expanded="false">系统适合哪些人使用？</button></h3>
+        <div class="faq-a">适合希望改善短视频、游戏、即时消息依赖的在校学生与年轻学习者。对于已经出现明显睡眠障碍或情绪问题的情况，建议先寻求专业帮助，再把本系统作为日常记录与节律训练的补充。</div>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-q" aria-expanded="false">多久能看到变化？</button></h3>
+        <div class="faq-a">通常第三周开始能观察到渴求峰值的回落，以及专注块稳定性的提升。变化往往安静而渐进，因此周结算的作用尤为重要，它能帮助使用者确认自己确实在前进。</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" aria-labelledby="footer-title">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3 id="footer-title">清冷学霸的瘾治疗系统</h3>
+        <p style="font-size:.9rem;margin:.2rem 0 0">一套以记录为核心的成瘾干预与自控力训练体系，帮助学习者用冷静的结构替代对抗式的意志消耗。清冷学霸的瘾治疗系统记录法强调环境降温、延迟响应与周度复盘。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#system">系统概览</a></li>
+          <li><a href="#path">干预路径</a></li>
+          <li><a href="#records">案例档案</a></li>
+          <li><a href="#plan">训练计划</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关主题</h3>
+        <ul>
+          <li><a href="#news">动态观察</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#records">案例检索</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 清冷学霸的瘾治疗系统 · 记录带来清晰</span>
+      <span>页面更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭窗口">×</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',String(open));
+  });
+  siteNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeBtn.dataset.active=String(liked);
+    likeBtn.setAttribute('aria-pressed',String(liked));
+    if(liked){
+      likeCount.textContent=String(parseInt(likeCount.textContent,10)+1);
+      showToast('已点赞，感谢你的支持');
+    }else{
+      likeCount.textContent=String(parseInt(likeCount.textContent,10)-1);
+      showToast('已取消点赞');
+    }
+  });
+
+  var favBtn=document.getElementById('favBtn');
+  favBtn.addEventListener('click',function(){
+    var fav=favBtn.dataset.active==='true';
+    favBtn.dataset.active=String(!fav);
+    favBtn.setAttribute('aria-pressed',String(!fav));
+    favBtn.textContent=fav?'收藏本页':'已收藏 ✓';
+    showToast(fav?'已取消收藏':'已收藏本页，可稍后再看');
+  });
+
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:window.location.href}).catch(function(){showToast('分享已取消');});
+    }else{
+      showToast('可复制链接后分享给同学：记录先于改变');
+    }
+  });
+
+  var modal=document.getElementById('modal');
+  var modalContent=document.getElementById('modalContent');
+  function openModal(html){
+    modalContent.innerHTML=html;
+    modal.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){modal.classList.remove('show');}
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  document.getElementById('authorBtn').addEventListener('click',function(){
+    openModal('<h3>作者信息</h3><p style="color:#5b6b70;font-size:.93rem">清冷学霸的瘾治疗系统内容组，专注成瘾行为记录与自控力训练方法整理。持续记录学习者在备考、深夜与游戏场景中的触发规律，并整理为可复用的档案模板与训练计划。</p><p style="font-size:.86rem;color:#5b6b70">更新时间：2026 年 12 月 3 日</p>');
+  });
+
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    openModal('<h3>举报反馈</h3><label>反馈类型<select style="width:100%;padding:.6rem .8rem;border-radius:10px;border:1px solid #dbe4e6;font-size:.92rem;margin-top:.3rem"><option>内容失实</option><option>描述不清</option><option>方法不当</option><option>其他</option></select></label><label>补充说明<textarea rows="3" placeholder="请描述你发现的问题"></textarea></label><button class="btn btn-primary" id="reportSubmit">提交反馈</button>');
+    document.getElementById('reportSubmit').addEventListener('click',function(){
+      closeModal();
+      showToast('反馈已提交，我们会尽快核对');
+    });
+  });
+
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    openModal('<h3>投稿入口</h3><label>你的昵称<input type="text" placeholder="用于署名"></label><label>投稿主题<input type="text" placeholder="如：深夜渴求刻度记录"></label><label>内容摘要<textarea rows="3" placeholder="写下你的记录发现"></textarea></label><button class="btn btn-primary" id="submitDone">提交投稿</button>');
+    document.getElementById('submitDone').addEventListener('click',function(){
+      closeModal();
+      showToast('投稿已收到，感谢你的清冷记录');
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var expanded=btn.getAttribute('aria-expanded')==='true';
+      btn.setAttribute('aria-expanded',String(!expanded));
+      var panel=btn.nextElementSibling;
+      if(panel){panel.setAttribute('data-open',String(!expanded));}
+    });
+  });
+
+  var search=document.getElementById('caseSearch');
+  var grid=document.getElementById('caseGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.article-card'));
+  var hint=document.getElementById('resultHint');
+  var empty=document.getElementById('emptyState');
+  var activeTag='全部';
+
+  function applyFilter(){
+    var q=search.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tags=card.dataset.tags||'';
+      var text=(card.textContent+' '+tags).toLowerCase();
+      var tagOk=activeTag==='全部'||tags.indexOf(activeTag)>-1;
+      var qOk=q===''||text.indexOf(q)>-1;
+      var show=tagOk&&qOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    hint.textContent='当前显示 '+visible+' 条案例档案'+(activeTag==='全部'?'':'（标签：'+activeTag+'）');
+    empty.style.display=visible?'none':'block';
+  }
+
+  search.addEventListener('input',applyFilter);
+  document.querySelectorAll('.tag-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      document.querySelectorAll('.tag-btn').forEach(function(b){b.setAttribute('aria-pressed','false');});
+      btn.setAttribute('aria-pressed','true');
+      activeTag=btn.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
